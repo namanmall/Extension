@@ -1,0 +1,22 @@
+{
+  "name": "EaselearnAI Assistant",
+  "version": "1.0.0",
+  "description": "An on-page AI assistant. Click the extension icon to go to your dashboard.",
+  "manifest_version": 3,
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "index.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_title": "EaselearnAI Assistant (Go to Dashboard)"
+  }
+}
